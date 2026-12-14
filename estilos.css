@@ -1,0 +1,33 @@
+:root {
+  background: #edf3f8;
+  color: #153451;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+body {
+  margin: 0;
+  padding: clamp(16px, 5vw, 60px);
+}
+
+main {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: clamp(18px, 4vw, 36px);
+  background: #fff;
+  border: 1px solid #cfdeeb;
+  border-radius: 16px;
+}
+
+.marca {
+  color: #963d12;
+  font-weight: 700;
+}
+
+h1, h2 {
+  line-height: 1.25;
+}
+
+a {
+  color: #07549d;
+}
